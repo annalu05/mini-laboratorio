@@ -1,0 +1,57 @@
+body{
+    background-color: beige;
+}
+
+#header{
+    color: #535353 !important;
+}
+
+#hero{
+    height: 500px;
+    background-color: #d4d4d4;
+}
+
+#h{
+    padding-top: 20px;
+}
+
+#hh{
+    padding-top: 60px;
+}
+
+#aboutus{
+    height: 700px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.naranja{
+    color: #ff5e00;
+}
+
+.titulo_pequeno{
+    font-weight: 10px;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.imgsilla{
+    height: 658px;
+    width: 650px;
+}
+
+.abp{
+    padding-top: 20px;
+}
+
+.margen-10-izquierda{
+    margin-left: 10px;
+}
+
+#footer{
+    height: 200px;
+    background-color: #303030;
+    color: white;
+}
